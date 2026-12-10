@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026年12月6日 15:23",
+  "last_checked": "2026年12月10日 22:21",
   "policies": [
     {
       "id": "5cb10461bd20",
@@ -82,6 +82,16 @@
         }
       ],
       "discovered_at": "2026-11-29T07:16:46.451Z"
+    },
+    {
+      "id": "096a2f729867",
+      "title": "商务部办公厅等8单位关于推进企业出海服务“高效办成一件事”的通知",
+      "publish_date": "2026-11-19",
+      "document_no": "",
+      "summary": "【发布日期】2026-11-19\n【核心内容】外事部门做好领事认证办理，优化受理、流转、发证流程。 按照“能简则简、应减尽减”原则，优化关联性业务办理流程及所需材料。 广泛收集用户使用反馈及评价，持续优化业务流程。 深化政企常态化沟通，及时响应企业困难问题，从“解决一个诉求”延伸至“打通一串堵点”，拓展至“破解一类问题”，持续优化企业出海服务生态。",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100013/c5254171/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-10T14:21:18.440Z"
     },
     {
       "id": "304c9209ee0c",
@@ -1712,6 +1722,46 @@
       "url": "https://fgk.chinatax.gov.cn/zcfgk/c102439/c5254098/content.html",
       "attachments": [],
       "discovered_at": "2026-12-05T07:36:29.523Z"
+    },
+    {
+      "id": "b70bcc7971c1",
+      "title": "税法便利贴：存货成本如何在企业所得税税前扣除？",
+      "publish_date": "",
+      "document_no": "",
+      "summary": "【核心内容】国家税务总局政策法规库 .arctips .article .arc_cont p img{ width: 700px; } #fontzoom video,#fontzoom div video{ height:500px!important; } @media screen and (max-width:768px){ #fontzoom video,#fontzoom div video{ height:100%!importan",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100016/c5254201/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-10T14:21:18.732Z"
+    },
+    {
+      "id": "6c1ae8108573",
+      "title": "办税小知识：如何在电子税务局进行发票查验？",
+      "publish_date": "",
+      "document_no": "",
+      "summary": "【核心内容】国家税务总局政策法规库 .arctips .article .arc_cont p img{ width: 700px; } #fontzoom video,#fontzoom div video{ height:500px!important; } @media screen and (max-width:768px){ #fontzoom video,#fontzoom div video{ height:100%!importan 立即注册账号 网站纠错 解读 中国政府网 国家税务总局各省级税务局 北京 天津 河北 山西 内蒙古 辽宁 吉林 黑龙江 上海 江苏 浙江 安徽 福建 江西 山东 河南 湖北 湖南 广东 广西 海南 重庆 四川 贵州 云南 西藏 陕西 甘肃 青海 宁夏 新疆 大连 宁波 厦门 青岛 深圳 直属单位 国家税务总局税务干部学院 中国税务杂志社 中国税务报社 中国税务出版社 税务相关 中国税务学会 中国国际税收研究会 中国注册税务师协会 ",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102439/c5254199/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-10T14:21:19.022Z"
+    },
+    {
+      "id": "987d23eacd57",
+      "title": "税法小课堂：如何理解增值税法中所称的非正常损失？",
+      "publish_date": "",
+      "document_no": "",
+      "summary": "【核心内容】国家税务总局政策法规库 .arctips .article .arc_cont p img{ width: 700px; } #fontzoom video,#fontzoom div video{ height:500px!important; } @media screen and (max-width:768px){ #fontzoom video,#fontzoom div video{ height:100%!importan 立即注册账号 网站纠错 增值税 解读 中国政府网 国家税务总局各省级税务局 北京 天津 河北 山西 内蒙古 辽宁 吉林 黑龙江 上海 江苏 浙江 安徽 福建 江西 山东 河南 湖北 湖南 广东 广西 海南 重庆 四川 贵州 云南 西藏 陕西 甘肃 青海 宁夏 新疆 大连 宁波 厦门 青岛 深圳 直属单位 国家税务总局税务干部学院 中国税务杂志社 中国税务报社 中国税务出版社 税务相关 中国税务学会 中国国际税收研究会 中国注册税务",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102436/c5254197/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-10T14:21:19.302Z"
+    },
+    {
+      "id": "77aea3673663",
+      "title": "新版增值税申报表2027年启用！“本年累计”数可通过电子税务局查看",
+      "publish_date": "",
+      "document_no": "",
+      "summary": "【核心内容】新版增值税申报表2027年启用！",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100016/c5254178/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-10T14:21:19.607Z"
     }
   ]
 }
