@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026年12月18日 13:11",
+  "last_checked": "2026年12月19日 13:00",
   "policies": [
     {
       "id": "5cb10461bd20",
@@ -30,6 +30,22 @@
       "url": "https://fgk.chinatax.gov.cn/zcfgk/c100016/c5254310/content.html",
       "attachments": [],
       "discovered_at": "2026-12-18T05:11:29.676Z"
+    },
+    {
+      "id": "efae8a988c9a",
+      "title": "国家税务总局 工业和信息化部关于发布《免征车辆购置税的设有固定装置的非运输专用作业车辆目录》（第二十四...",
+      "publish_date": "2026-12-15",
+      "document_no": "",
+      "summary": "【发布日期】2026-12-15\n【核心内容】附件：免征车辆购置税的设有固定装置的非运输专用作业车辆目录（第二十四批）.wps 国家税务总局 工业和信息化部 2026年12月15日 【打印】 【下载】 纠错或建议 关联解读 关联文件 关联问答",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254375/content.html",
+      "attachments": [
+        {
+          "name": "免征车辆购置税的设有固定装置的非运输专用作业车辆目录（第二十四批）.wps",
+          "url": "https://fgk.chinatax.gov.cn/zcfgk/c100012/c5254375/5254375/files/%E5%85%8D%E5%BE%81%E8%BD%A6%E8%BE%86%E8%B4%AD%E7%BD%AE%E7%A8%8E%E7%9A%84%E8%AE%BE%E6%9C%89%E5%9B%BA%E5%AE%9A%E8%A3%85%E7%BD%AE%E7%9A%84%E9%9D%9E%E8%BF%90%E8%BE%93%E4%B8%93%E7%94%A8%E4%BD%9C%E4%B8%9A%E8%BD%A6%E8%BE%86%E7%9B%AE%E5%BD%95%EF%BC%88%E7%AC%AC%E4%BA%8C%E5%8D%81%E5%9B%9B%E6%89%B9%EF%BC%89.wps",
+          "local_path": "./attachments/efae8a988c9a/免征车辆购置税的设有固定装置的非运输专用作业车辆目录（第二十四批）.wps"
+        }
+      ],
+      "discovered_at": "2026-12-19T05:00:25.693Z"
     },
     {
       "id": "455be3adc969",
@@ -1930,6 +1946,26 @@
       "url": "https://fgk.chinatax.gov.cn/zcfgk/c100016/c5254329/content.html",
       "attachments": [],
       "discovered_at": "2026-12-18T05:11:29.406Z"
+    },
+    {
+      "id": "fe619f082ed1",
+      "title": "@中国税务有回应：成品油零售实现“交易即开票”后，多笔加油记录可以汇总开票吗？",
+      "publish_date": "",
+      "document_no": "",
+      "summary": "【核心内容】@中国税务有回应：成品油零售实现“交易即开票”后，多笔加油记录可以汇总开票吗？",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c103097/c5254370/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-19T05:00:26.320Z"
+    },
+    {
+      "id": "29bcdb1e3d32",
+      "title": "税法小课堂：水资源税的纳税期限是如何规定的？",
+      "publish_date": "",
+      "document_no": "",
+      "summary": "【核心内容】国家税务总局政策法规库 .arctips .article .arc_cont p img{ width: 700px; } #fontzoom video,#fontzoom div video{ height:500px!important; } @media screen and (max-width:768px){ #fontzoom video,#fontzoom div video{ height:100%!importan 立即注册账号 网站纠错 水资源税 解读 中国政府网 国家税务总局各省级税务局 北京 天津 河北 山西 内蒙古 辽宁 吉林 黑龙江 上海 江苏 浙江 安徽 福建 江西 山东 河南 湖北 湖南 广东 广西 海南 重庆 四川 贵州 云南 西藏 陕西 甘肃 青海 宁夏 新疆 大连 宁波 厦门 青岛 深圳 直属单位 国家税务总局税务干部学院 中国税务杂志社 中国税务报社 中国税务出版社 税务相关 中国税务学会 中国国际税收研究会 中国注册税",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102436/c5254368/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-19T05:00:26.563Z"
     }
   ]
 }
