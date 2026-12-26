@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026年12月25日 13:52",
+  "last_checked": "2026年12月26日 13:44",
   "policies": [
     {
       "id": "5cb10461bd20",
@@ -30,6 +30,16 @@
       "url": "https://fgk.chinatax.gov.cn/zcfgk/c100016/c5254310/content.html",
       "attachments": [],
       "discovered_at": "2026-12-18T05:11:29.676Z"
+    },
+    {
+      "id": "1d4703683dca",
+      "title": "一图了解：2027年1月1日起小汽车、摩托车调整为零售环节征收消费税，相关征管事...",
+      "publish_date": "2027-01-01",
+      "document_no": "",
+      "summary": "【发布日期】2027-01-01\n【核心内容】一图了解：2027年1月1日起小汽车、摩托车调整为零售环节征收消费税，相关征管事项有哪些新规定？",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c100016/c5254511/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-26T05:44:59.516Z"
     },
     {
       "id": "efae8a988c9a",
@@ -2082,6 +2092,16 @@
       "url": "https://fgk.chinatax.gov.cn/zcfgk/c103096/c5254455/content.html",
       "attachments": [],
       "discovered_at": "2026-12-25T05:52:08.678Z"
+    },
+    {
+      "id": "b5fd20881efb",
+      "title": "办税小知识：跨地区提供建筑服务的纳税人如何通过电子税务局预缴税款？",
+      "publish_date": "",
+      "document_no": "",
+      "summary": "【核心内容】国家税务总局政策法规库 .arctips .article .arc_cont p img{ width: 700px; } #fontzoom video,#fontzoom div video{ height:500px!important; } @media screen and (max-width:768px){ #fontzoom video,#fontzoom div video{ height:100%!importan",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c102439/c5254509/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-26T05:44:59.833Z"
     }
   ]
 }
