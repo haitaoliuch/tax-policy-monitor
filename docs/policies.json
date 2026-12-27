@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026年12月26日 13:44",
+  "last_checked": "2026年12月27日 13:35",
   "policies": [
     {
       "id": "5cb10461bd20",
@@ -2102,6 +2102,16 @@
       "url": "https://fgk.chinatax.gov.cn/zcfgk/c102439/c5254509/content.html",
       "attachments": [],
       "discovered_at": "2026-12-26T05:44:59.833Z"
+    },
+    {
+      "id": "ffff0147c6c9",
+      "title": "@中国税务有回应：代用工单位支付给劳务派遣员工属于福利的过节费能否单独开具发票?",
+      "publish_date": "",
+      "document_no": "",
+      "summary": "【核心内容】请查看政策原文。",
+      "url": "https://fgk.chinatax.gov.cn/zcfgk/c103097/c5254513/content.html",
+      "attachments": [],
+      "discovered_at": "2026-12-27T05:35:24.069Z"
     }
   ]
 }
